@@ -25,6 +25,8 @@ The build script handles all dependencies and building issues automatically:
 
 ## Usage
 
+sudo torghost -s
+
 ```text
   -s      --start        Start Torghost
   -r      --switch       Request new tor exit node
