@@ -2,6 +2,8 @@
 
 TorGhost is an anonymization script that redirects all internet traffic through the SOCKS5 Tor proxy. DNS requests are also routed through Tor, preventing DNS leaks. The script also blocks unsafe packets from leaving the system — some packets, like ping requests, can compromise your identity.
 
+Please do not use it for illegal or unethical purposes.
+
 **This is a maintained continuation of the original [SusmithKrishnan/torghost](https://github.com/SusmithKrishnan/torghost) repository, which was archived by its owner. It fixes build issues that prevent the original from working on current Debian-based distributions.**
 
 ## Supported platforms
@@ -9,6 +11,7 @@ TorGhost is an anonymization script that redirects all internet traffic through 
 Any current Debian-based distribution (Debian 11+, Kali, Ubuntu 20.04+, Mint, ParrotOS). 
 
 ## Build and install from source
+Before installation make a backup of your system with a tool like Timeshift.
 
 ```bash
 git clone https://github.com/Noah-H309/Torghost
