@@ -12,7 +12,7 @@ Any current Debian-based distribution (Debian 11+, Kali, Ubuntu 20.04+, Mint, Pa
 
 ```bash
 git clone https://github.com/Noah-H309/Torghost
-cd torghost
+cd Torghost
 chmod +x build.sh
 ./build.sh
 ```
